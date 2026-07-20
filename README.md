@@ -74,3 +74,9 @@ pytest
 - XGBoost
 - Docker
 - Pytest
+
+## GitHub Actions CI enabled
+
+git add .
+git commit -m "Trigger GitHub Actions"
+git push
