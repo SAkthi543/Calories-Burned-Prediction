@@ -1,0 +1,14 @@
+aliases: []
+creation_timestamp: 1784166721786
+current_stage: Production
+description: null
+last_updated_timestamp: 1784166721836
+name: CaloriesBurnedPrediction
+run_id: 8f2acb36380f44be8a02dc4c9f739b37
+run_link: null
+source: file:///K:/Sakthivelu/Calories%20Burned%20Prediction/mlruns/0/8f2acb36380f44be8a02dc4c9f739b37/artifacts/model
+status: READY
+status_message: null
+storage_location: file:///K:/Sakthivelu/Calories%20Burned%20Prediction/mlruns/0/8f2acb36380f44be8a02dc4c9f739b37/artifacts/model
+user_id: null
+version: 4

@@ -1,0 +1,15 @@
+artifact_uri: file:///K:/Sakthivelu/Calories%20Burned%20Prediction/mlruns/0/b248af5253074f29ae7c309c7db2e8cf/artifacts
+end_time: 1784169289205
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: b248af5253074f29ae7c309c7db2e8cf
+run_name: LinearRegression
+run_uuid: b248af5253074f29ae7c309c7db2e8cf
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1784169269761
+status: 3
+tags: []
+user_id: Asus

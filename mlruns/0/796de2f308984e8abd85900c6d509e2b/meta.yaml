@@ -1,0 +1,15 @@
+artifact_uri: file:///K:/Sakthivelu/Calories%20Burned%20Prediction/mlruns/0/796de2f308984e8abd85900c6d509e2b/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 796de2f308984e8abd85900c6d509e2b
+run_name: GradientBoosting
+run_uuid: 796de2f308984e8abd85900c6d509e2b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1784169327838
+status: 1
+tags: []
+user_id: Asus

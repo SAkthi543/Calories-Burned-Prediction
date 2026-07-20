@@ -1,0 +1,15 @@
+artifact_uri: file:///K:/Sakthivelu/Calories%20Burned%20Prediction/mlruns/0/9c01418601754543a65f329d0075dffa/artifacts
+end_time: 1784165925189
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 9c01418601754543a65f329d0075dffa
+run_name: XGBoost
+run_uuid: 9c01418601754543a65f329d0075dffa
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1784165916957
+status: 3
+tags: []
+user_id: Asus

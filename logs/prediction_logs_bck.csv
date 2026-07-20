@@ -1,0 +1,4 @@
+Age,Gender,Weight (kg),Height (m),Max_BPM,Avg_BPM,Resting_BPM,Session_Duration (hours),Workout_Type,Fat_Percentage,Water_Intake (liters),Workout_Frequency (days/week),Experience_Level,Prediction,Model_Name,Model_Version,Timestamp
+25,Male,75.0,1.75,190,150,60,1.5,Cardio,20.5,2.5,4,2,1092.736912305415,CaloriesBurnedPrediction,8,2026-07-19 13:13:10
+25,Male,75.0,1.75,190,150,60,1.5,Cardio,20.5,2.5,4,2,1092.736912305415,CaloriesBurnedPrediction,8,2026-07-19 13:16:13
+25,Male,75.0,1.75,190,150,60,1.5,Cardio,20.5,2.5,4,2,1092.736912305415,CaloriesBurnedPrediction,8,2026-07-19 13:18:01
